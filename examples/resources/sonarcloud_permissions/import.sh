@@ -1,0 +1,1 @@
+terraform import sonarcloud_permissions.finance_developers my-org/AYxxxxxxxxxxxxxxxx:Finance%20Developers
