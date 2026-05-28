@@ -1,0 +1,35 @@
+# Compiled binaries
+terraform-provider-sonarcloud
+terraform-provider-sonarcloud_v*
+terraform-provider-*
+*.exe
+*.test
+*.out
+*.prof
+
+# GoReleaser output
+dist/
+
+# Terraform working dirs and state
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Local development overrides
+.terraformrc
+terraform.rc
